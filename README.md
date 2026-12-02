@@ -99,7 +99,7 @@ Each chart's table, as it went into Plotlay, with its source. They load in Excel
 | `data/adelaide_heights.csv` | Adelaide building heights by source | © OpenStreetMap contributors (ODbL); City of Adelaide 3D Model, Data.SA (CC BY) |
 | `data/plotlay_imports.csv` | Plotlay imports, 2 Dec 2026 | The Plotlay app repository, 2 December 2026 (module names and imports only) |
 | `data/paris_magenta.csv` | Bikes past boulevard de Magenta each day | Ville de Paris, comptage vélo, ODbL |
-| `data/paris_magenta_days.csv` | The same counts, one row per day with its weekday | Ville de Paris, comptage vélo, ODbL |
+| `data/paris_magenta_days.csv` | The same daily counts, plain column names (date, bikes) | Ville de Paris, comptage vélo, ODbL |
 
 `data/numbers.json` holds the figures the titles quote; `data/visualtypes.json` is Plotlay's own list of the 53 kinds (`list_visual_types` on the connector answers the same). `checks/verify_numbers.py` checks the quoted figures against the tables.
 
