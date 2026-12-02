@@ -433,6 +433,18 @@
    "connector": "make_chart map.symbols"
   },
   {
+   "id": "dorling",
+   "family": "maps",
+   "name": "Bubble map (Dorling)",
+   "engine": {
+    "chart": "map",
+    "key": "spread"
+   },
+   "good": "A circle per place sized by one number and coloured by another, pushed apart so none overlap while each stays near home",
+   "app": "Analysis, map picture, Circles sized by a value, Push apart",
+   "connector": "make_chart map.symbols.spread; legendLook column or band; titleLook arc"
+  },
+  {
    "id": "heat",
    "family": "maps",
    "name": "Heat",

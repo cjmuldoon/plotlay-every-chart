@@ -1,6 +1,6 @@
 # Every kind of chart and map in Plotlay
 
-All 53 kinds of data visual that [Plotlay](https://www.getplotlay.com) draws, in ten families from bars to globes, 3D and boards, each shown with real open data. **Live version, with the video:** [getplotlay.com/showcase/every-chart](https://www.getplotlay.com/showcase/every-chart/)
+All 54 kinds of data visual that [Plotlay](https://www.getplotlay.com) draws, in ten families from bars to globes, 3D and boards, each shown with real open data. **Live version, with the video:** [getplotlay.com/showcase/every-chart](https://www.getplotlay.com/showcase/every-chart/)
 
 ![Nine of the pictures on one sheet: a calendar of daily bike counts in Paris, a Sankey of flight passengers from Australian cities, flight routes on an Equal Earth map, a two-value map of heat and older residents in Western Sydney, street direction roses, a treemap of New York's street trees, a bump chart, big numbers and a hand drawn hexagon map of Australia](visuals/hero_16x9.jpg)
 
@@ -8,7 +8,7 @@ All 53 kinds of data visual that [Plotlay](https://www.getplotlay.com) draws, in
 
 The example project holds the 29 charts, one of every chart type, each with its table and credit. The map pictures are drawn from the published Plotlay examples each one names; the 3D, AR and video kinds are app renders from their own showcases.
 
-## The 53 kinds
+## The 54 kinds
 
 | Family | Kind | Good for | Connector |
 |---|---|---|---|
@@ -47,6 +47,7 @@ The example project holds the 29 charts, one of every chart type, each with its 
 | Maps | Hexagons | Points or areas counted into equal hexagons, so big empty areas do not dominate | `hex_grid; hex_aggregate` |
 | Maps | Dots per unit | One dot for every so many people, homes or trips inside each area | `make_chart map.dots` |
 | Maps | Sized symbols | A circle sized by a value at each place | `make_chart map.symbols` |
+| Maps | Bubble map (Dorling) | A circle per place sized by one number and coloured by another, pushed apart so none overlap while each stays near home | `make_chart map.symbols.spread; legendLook column or band; titleLook arc` |
 | Maps | Heat | Where points crowd together, as a smooth glow | `style_data_layer heat` |
 | Maps | Travel time areas | How far people get on foot, by car or by public transport in so many minutes | `walking_catchments; drive_times; transit_times` |
 | Maps | Flow lines and great circles | Trips between places, widened by how many: curves, straight lines or great circles | `add_routes; style_data_layer arcs` |
@@ -101,7 +102,7 @@ Each chart's table, as it went into Plotlay, with its source. They load in Excel
 | `data/paris_magenta.csv` | Bikes past boulevard de Magenta each day | Ville de Paris, comptage vélo, ODbL |
 | `data/paris_magenta_days.csv` | The same daily counts, plain column names (date, bikes) | Ville de Paris, comptage vélo, ODbL |
 
-`data/numbers.json` holds the figures the titles quote; `data/visualtypes.json` is Plotlay's own list of the 53 kinds (`list_visual_types` on the connector answers the same). `checks/verify_numbers.py` checks the quoted figures against the tables.
+`data/numbers.json` holds the figures the titles quote; `data/visualtypes.json` is Plotlay's own list of the 54 kinds (`list_visual_types` on the connector answers the same). `checks/verify_numbers.py` checks the quoted figures against the tables.
 
 ## Rebuild
 
