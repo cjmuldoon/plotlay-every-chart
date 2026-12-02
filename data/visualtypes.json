@@ -1,0 +1,641 @@
+{
+ "families": [
+  [
+   "compare",
+   "Compare"
+  ],
+  [
+   "distribution",
+   "Distribution"
+  ],
+  [
+   "time",
+   "Change over time"
+  ],
+  [
+   "part",
+   "Part of a whole"
+  ],
+  [
+   "relation",
+   "Relationships"
+  ],
+  [
+   "flow",
+   "Flows and links"
+  ],
+  [
+   "numbers",
+   "Numbers and tables"
+  ],
+  [
+   "maps",
+   "Maps"
+  ],
+  [
+   "3d",
+   "3D"
+  ],
+  [
+   "boards",
+   "Boards and dashboards"
+  ]
+ ],
+ "types": [
+  {
+   "id": "bar",
+   "family": "compare",
+   "name": "Bars",
+   "engine": {
+    "chart": "bar"
+   },
+   "good": "Ranking places or things by one number, the names written along the bars",
+   "app": "Analysis, New chart, Bars",
+   "connector": "make_chart type bar"
+  },
+  {
+   "id": "column",
+   "family": "compare",
+   "name": "Columns",
+   "engine": {
+    "chart": "column"
+   },
+   "good": "Totals for each year, month or group, side by side or stacked",
+   "app": "Analysis, New chart, Columns",
+   "connector": "make_chart type column"
+  },
+  {
+   "id": "range",
+   "family": "compare",
+   "name": "Low to high",
+   "engine": {
+    "chart": "range"
+   },
+   "good": "Each row’s lowest and highest, or its before and after as an arrow",
+   "app": "Analysis, New chart, Low to high",
+   "connector": "make_chart type range"
+  },
+  {
+   "id": "bullet",
+   "family": "compare",
+   "name": "Bullet",
+   "engine": {
+    "chart": "bullet"
+   },
+   "good": "Each figure against its target, over shaded bands",
+   "app": "Analysis, New chart, Bullet",
+   "connector": "make_chart type bullet"
+  },
+  {
+   "id": "gauge",
+   "family": "compare",
+   "name": "Gauge",
+   "engine": {
+    "chart": "gauge"
+   },
+   "good": "One figure on a dial between two ends, with a target",
+   "app": "Analysis, New chart, Gauge",
+   "connector": "make_chart type gauge"
+  },
+  {
+   "id": "pack",
+   "family": "compare",
+   "name": "Packed bubbles",
+   "engine": {
+    "chart": "pack"
+   },
+   "good": "Many sizes at a glance, grouped by colour, where the order matters less than the scale",
+   "app": "Analysis, New chart, Packed bubbles",
+   "connector": "make_chart type pack"
+  },
+  {
+   "id": "combo",
+   "family": "compare",
+   "name": "Columns and a line",
+   "engine": {
+    "chart": "combo"
+   },
+   "good": "Two measures on one time axis, a second scale on the right",
+   "app": "Analysis, New chart, Columns and a line",
+   "connector": "make_chart type combo"
+  },
+  {
+   "id": "small-multiples",
+   "family": "compare",
+   "name": "Small multiples",
+   "engine": {
+    "chart": "*",
+    "key": "facet"
+   },
+   "good": "The same chart for each city or group on one scale, so their shapes compare",
+   "app": "Analysis, any chart, Panels for each",
+   "connector": "make_chart facet"
+  },
+  {
+   "id": "histogram",
+   "family": "distribution",
+   "name": "Histogram",
+   "engine": {
+    "chart": "histogram"
+   },
+   "good": "How a number spreads: where most values sit and how far the tail runs",
+   "app": "Analysis, New chart, Histogram",
+   "connector": "make_chart type histogram"
+  },
+  {
+   "id": "box",
+   "family": "distribution",
+   "name": "Box plot",
+   "engine": {
+    "chart": "box"
+   },
+   "good": "Spreads side by side: medians, quartiles and the values beyond",
+   "app": "Analysis, New chart, Box plot",
+   "connector": "make_chart type box"
+  },
+  {
+   "id": "beeswarm",
+   "family": "distribution",
+   "name": "Beeswarm",
+   "engine": {
+    "chart": "beeswarm"
+   },
+   "good": "Every value a dot, so clusters and lone outliers show and can be named",
+   "app": "Analysis, New chart, Beeswarm (a dot each)",
+   "connector": "make_chart type beeswarm"
+  },
+  {
+   "id": "rings",
+   "family": "distribution",
+   "name": "Rings",
+   "engine": {
+    "chart": "rings"
+   },
+   "good": "One dot per record by how long or far, in rings: days waiting, minutes late",
+   "app": "Analysis, New chart, Rings (a dot each)",
+   "connector": "make_chart type rings"
+  },
+  {
+   "id": "rose",
+   "family": "distribution",
+   "name": "Rose",
+   "engine": {
+    "chart": "rose"
+   },
+   "good": "Compass bearings: which way the streets run or the wind blows",
+   "app": "Analysis, New chart, Street directions (rose)",
+   "connector": "make_chart type rose; street_directions"
+  },
+  {
+   "id": "line",
+   "family": "time",
+   "name": "Line",
+   "engine": {
+    "chart": "line"
+   },
+   "good": "Change over time for a few series, each named at its end, with an optional projection",
+   "app": "Analysis, New chart, Line over time",
+   "connector": "make_chart type line"
+  },
+  {
+   "id": "area",
+   "family": "time",
+   "name": "Area",
+   "engine": {
+    "chart": "area"
+   },
+   "good": "A total over time and the parts it is made of, stacked or to 100%",
+   "app": "Analysis, New chart, Area",
+   "connector": "make_chart type area"
+  },
+  {
+   "id": "slope",
+   "family": "time",
+   "name": "Slope",
+   "engine": {
+    "chart": "slope"
+   },
+   "good": "Before and after for many rows at once: who rose and who fell",
+   "app": "Analysis, New chart, Slope",
+   "connector": "make_chart type slope"
+  },
+  {
+   "id": "bump",
+   "family": "time",
+   "name": "Bump",
+   "engine": {
+    "chart": "bump"
+   },
+   "good": "Rank over time: who overtook whom",
+   "app": "Analysis, New chart, Bump (rank over time)",
+   "connector": "make_chart type bump"
+  },
+  {
+   "id": "timeline",
+   "family": "time",
+   "name": "Timeline",
+   "engine": {
+    "chart": "timeline"
+   },
+   "good": "Events and periods in order, in lanes, names that never overlap",
+   "app": "Analysis, New chart, Timeline",
+   "connector": "make_chart type timeline"
+  },
+  {
+   "id": "calendar",
+   "family": "time",
+   "name": "Calendar heat map",
+   "engine": {
+    "chart": "heatmap",
+    "key": "heat.calendar"
+   },
+   "good": "A daily series as a square a day: weekdays, seasons, holidays and gaps at once",
+   "app": "Analysis, New chart, Heat map, A calendar",
+   "connector": "make_chart type heatmap, heat.calendar"
+  },
+  {
+   "id": "pie",
+   "family": "part",
+   "name": "Pie or donut",
+   "engine": {
+    "chart": "pie"
+   },
+   "good": "A few shares of one whole, the total in the hole",
+   "app": "Analysis, New chart, Pie or donut",
+   "connector": "make_chart type pie"
+  },
+  {
+   "id": "treemap",
+   "family": "part",
+   "name": "Treemap",
+   "engine": {
+    "chart": "treemap"
+   },
+   "good": "Many parts of a whole, nested in groups",
+   "app": "Analysis, New chart, Treemap",
+   "connector": "make_chart type treemap"
+  },
+  {
+   "id": "waterfall",
+   "family": "part",
+   "name": "Waterfall",
+   "engine": {
+    "chart": "waterfall"
+   },
+   "good": "How a total is built up or worn down, step by step",
+   "app": "Analysis, New chart, Waterfall",
+   "connector": "make_chart type waterfall"
+  },
+  {
+   "id": "scatter",
+   "family": "relation",
+   "name": "Scatter and bubbles",
+   "engine": {
+    "chart": "scatter"
+   },
+   "good": "Whether two numbers move together, with a trend line, quadrants and named points",
+   "app": "Analysis, New chart, Scatter",
+   "connector": "make_chart type scatter"
+  },
+  {
+   "id": "heatmap",
+   "family": "relation",
+   "name": "Heat map",
+   "engine": {
+    "chart": "heatmap"
+   },
+   "good": "A value by two categories at once: hour by weekday, risk by likelihood",
+   "app": "Analysis, New chart, Heat map",
+   "connector": "make_chart type heatmap"
+  },
+  {
+   "id": "sankey",
+   "family": "flow",
+   "name": "Sankey",
+   "engine": {
+    "chart": "sankey"
+   },
+   "good": "How amounts split and join between stages",
+   "app": "Analysis, New chart, Flows (Sankey)",
+   "connector": "make_chart type sankey"
+  },
+  {
+   "id": "bundle",
+   "family": "flow",
+   "name": "Links and hierarchy",
+   "engine": {
+    "chart": "bundle"
+   },
+   "good": "A network of links, bundled through its hierarchy: code, supply chains, org charts",
+   "app": "Analysis, New chart, Links and hierarchy",
+   "connector": "make_chart type bundle"
+  },
+  {
+   "id": "funnel",
+   "family": "flow",
+   "name": "Funnel over a map",
+   "engine": {
+    "chart": "funnel"
+   },
+   "good": "Dated records funnelling along a route on a map: ships into a port, ambulances into a hospital",
+   "app": "Analysis, New chart, Funnel over a map",
+   "connector": "funnel_chart; make_chart type funnel"
+  },
+  {
+   "id": "stat",
+   "family": "numbers",
+   "name": "Big numbers",
+   "engine": {
+    "chart": "stat"
+   },
+   "good": "The few figures that matter, with the change since last time and a sparkline",
+   "app": "Analysis, New chart, Big numbers",
+   "connector": "make_chart type stat"
+  },
+  {
+   "id": "table",
+   "family": "numbers",
+   "name": "Table",
+   "engine": {
+    "chart": "table"
+   },
+   "good": "Exact values with bars, heat and sparklines beside them",
+   "app": "Analysis, New chart, Table",
+   "connector": "make_chart type table"
+  },
+  {
+   "id": "matrix",
+   "family": "numbers",
+   "name": "Matrix",
+   "engine": {
+    "chart": "matrix"
+   },
+   "good": "A pivot of rows by columns with totals, cells shaded by value",
+   "app": "Analysis, New chart, Matrix (pivot table)",
+   "connector": "make_chart type matrix"
+  },
+  {
+   "id": "choropleth",
+   "family": "maps",
+   "name": "Coloured areas",
+   "engine": {
+    "chart": "map",
+    "style": "method"
+   },
+   "good": "A value for each area in classes, with a legend: where it is high and low",
+   "app": "Data layers, Style; Analysis, map picture",
+   "connector": "style_data_layer; make_chart type map"
+  },
+  {
+   "id": "bivariate",
+   "family": "maps",
+   "name": "Two values at once",
+   "engine": {
+    "style": "bivar"
+   },
+   "good": "Two measures on one map, three classes of each: heat against older residents",
+   "app": "Data layers, Style, Two values at once",
+   "connector": "style_data_layer bivariate"
+  },
+  {
+   "id": "hexagons",
+   "family": "maps",
+   "name": "Hexagons",
+   "engine": {
+    "tool": "hex_aggregate"
+   },
+   "good": "Points or areas counted into equal hexagons, so big empty areas do not dominate",
+   "app": "Data layers, Add, Hexagon grid",
+   "connector": "hex_grid; hex_aggregate"
+  },
+  {
+   "id": "dots",
+   "family": "maps",
+   "name": "Dots per unit",
+   "engine": {
+    "chart": "map",
+    "key": "dots"
+   },
+   "good": "One dot for every so many people, homes or trips inside each area",
+   "app": "Analysis, map picture, Dots",
+   "connector": "make_chart map.dots"
+  },
+  {
+   "id": "symbols",
+   "family": "maps",
+   "name": "Sized symbols",
+   "engine": {
+    "chart": "map",
+    "key": "symbols"
+   },
+   "good": "A circle sized by a value at each place",
+   "app": "Analysis, map picture, Symbols",
+   "connector": "make_chart map.symbols"
+  },
+  {
+   "id": "heat",
+   "family": "maps",
+   "name": "Heat",
+   "engine": {
+    "style": "heat"
+   },
+   "good": "Where points crowd together, as a smooth glow",
+   "app": "Data layers, Style, Heat",
+   "connector": "style_data_layer heat"
+  },
+  {
+   "id": "catchments",
+   "family": "maps",
+   "name": "Travel time areas",
+   "engine": {
+    "tool": "walking_catchments"
+   },
+   "good": "How far people get on foot, by car or by public transport in so many minutes",
+   "app": "Analyse, Walking catchments; Travel times",
+   "connector": "walking_catchments; drive_times; transit_times"
+  },
+  {
+   "id": "arcs",
+   "family": "maps",
+   "name": "Flow lines and great circles",
+   "engine": {
+    "style": "arcs"
+   },
+   "good": "Trips between places, widened by how many: curves, straight lines or great circles",
+   "app": "Data layers, Add, Routes from a table; Style, Lines",
+   "connector": "add_routes; style_data_layer arcs"
+  },
+  {
+   "id": "equal-earth",
+   "family": "maps",
+   "name": "Equal Earth",
+   "engine": {
+    "chart": "map",
+    "key": "projection"
+   },
+   "good": "The whole world with every country at its true size",
+   "app": "Analysis, map picture, World and look",
+   "connector": "make_chart map.projection equal-earth"
+  },
+  {
+   "id": "globe",
+   "family": "maps",
+   "name": "Globe",
+   "engine": {
+    "chart": "map",
+    "key": "projection"
+   },
+   "good": "A hemisphere from any point, turning in the video",
+   "app": "Analysis, map picture, World and look",
+   "connector": "make_chart map.projection globe"
+  },
+  {
+   "id": "rankings",
+   "family": "maps",
+   "name": "Rankings beside a map",
+   "engine": {
+    "chart": "map",
+    "key": "rankings"
+   },
+   "good": "The top places at each time step, with their share and change",
+   "app": "Analysis, map picture, Rankings",
+   "connector": "make_chart map.rankings"
+  },
+  {
+   "id": "insets",
+   "family": "maps",
+   "name": "Insets",
+   "engine": {
+    "chart": "map",
+    "key": "insets"
+   },
+   "good": "A closer look at a few places in boxes on the same picture",
+   "app": "Analysis, map picture, Insets",
+   "connector": "make_chart map.insets"
+  },
+  {
+   "id": "panels",
+   "family": "maps",
+   "name": "Map panels",
+   "engine": {
+    "chart": "map",
+    "key": "panels"
+   },
+   "good": "Small multiples of a map: the same place at each step of the time slider",
+   "app": "Analysis, map picture, Panels",
+   "connector": "make_chart map.panels"
+  },
+  {
+   "id": "compare-map",
+   "family": "maps",
+   "name": "Side by side or swipe",
+   "engine": {
+    "tool": "compare_map"
+   },
+   "good": "Two maps of one place, before and after, split or swiped",
+   "app": "Map, Compare",
+   "connector": "compare_map"
+  },
+  {
+   "id": "hand",
+   "family": "maps",
+   "name": "Hand drawn",
+   "engine": {
+    "chart": "map",
+    "key": "hand"
+   },
+   "good": "A sketch that reads as a sketch: inked lines, hatching, handwriting",
+   "app": "Analysis, map picture, World and look, Hand drawn",
+   "connector": "make_chart map.hand; look.hand"
+  },
+  {
+   "id": "video",
+   "family": "maps",
+   "name": "Time slider video",
+   "engine": {
+    "chart": "map",
+    "key": "time"
+   },
+   "good": "A map that steps through the years or hours as a video",
+   "app": "Map key, time slider; Analysis, map picture, Video",
+   "connector": "export_chart draws any step (the video is made in the app)"
+  },
+  {
+   "id": "extrude",
+   "family": "3d",
+   "name": "Height in 3D",
+   "engine": {
+    "style": "height"
+   },
+   "good": "Areas or hexagons raised by a value, so the peaks stand up",
+   "app": "Data layers, Style, Height in 3D",
+   "connector": "style_data_layer height"
+  },
+  {
+   "id": "grow",
+   "family": "3d",
+   "name": "Grow by year",
+   "engine": {
+    "style": "grow"
+   },
+   "good": "Buildings rising in the order they were built",
+   "app": "Data layers, Style, Grow by year",
+   "connector": "style_data_layer grow_by_year"
+  },
+  {
+   "id": "sepia",
+   "family": "3d",
+   "name": "Sepia city",
+   "engine": {
+    "tool": "save_view"
+   },
+   "good": "A whole city in 3D, toned by height or by age",
+   "app": "3D, Look, Sepia",
+   "connector": "save_view look sepia; set_city_3d"
+  },
+  {
+   "id": "tabletop",
+   "family": "3d",
+   "name": "Data on a table",
+   "engine": {
+    "tool": "data_tabletop"
+   },
+   "good": "A data layer as a model to stand on a table, stepped through a story",
+   "app": "Data layers, Data on a table",
+   "connector": "data_tabletop; data_story"
+  },
+  {
+   "id": "ar",
+   "family": "3d",
+   "name": "AR",
+   "engine": {
+    "tool": "prepare_ar_data"
+   },
+   "good": "The model or a data story on a real table or on site, through Plotlay Scan",
+   "app": "Share, See it in AR",
+   "connector": "prepare_ar_data; data_story_link"
+  },
+  {
+   "id": "board",
+   "family": "boards",
+   "name": "Boards",
+   "engine": {
+    "tool": "make_board"
+   },
+   "good": "Charts, maps and words laid out as an A4 page, a slide or a social square",
+   "app": "Analysis, Boards",
+   "connector": "take_snapshot; make_board; export_board"
+  },
+  {
+   "id": "dashboard",
+   "family": "boards",
+   "name": "Dashboards",
+   "engine": {
+    "tool": "make_cockpit"
+   },
+   "good": "A grid of live charts and numbers on one screen, kept up to date",
+   "app": "Analysis, Boards, Dashboard",
+   "connector": "make_cockpit"
+  }
+ ]
+}

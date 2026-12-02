@@ -1,0 +1,33 @@
+Every kind of chart and map. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/): derived tables, each from its source:
+  AIS: USCG, BOEM, NOAA (MarineCadastre.gov), US public domain
+  BITRE, International Airline Activity, city pairs, CC BY 3.0 AU
+  City of Melbourne, Census of Land Use and Employment (CLUE), CC BY 4.0
+  City of Melbourne, City of Sydney, Barcelona (CC BY 4.0); NYC Parks; DataSF (PDDL); Eau de Paris (ODbL); OpenStreetMap (ODbL)
+  Department for Infrastructure and Transport SA, Road Crash Data, CC BY 4.0
+  Department of Transport and Planning Victoria, Whole Fleet Vehicle Registration Snapshot, CC BY 4.0
+  GTFS from DIT SA, Transport Victoria, Transport for NSW and Translink; ABS Census 2021; CC BY 4.0
+  NSW DPHI, Greater Sydney Heat Vulnerability Index 2022; ABS Census 2021; CC BY 4.0
+  NSW Department of Planning, Housing and Infrastructure; ABS Building Approvals; CC BY 4.0
+  NYC Open Data, 311 Service Requests (no restrictions on use)
+  NYC Open Data, 311 Service Requests and Community Districts (no restrictions on use)
+  NYC Parks, 2015 Street Tree Census, NYC Open Data
+  NYC Parks, Street Tree Census 1995 and 2015, NYC Open Data
+  NYC Parks, Street Tree Census 1995, 2005, 2015, NYC Open Data
+  Parks and Wildlife Commission of the NT, Crocodile Capture Zones and Daily Count, CC BY 4.0
+  SA Housing Trust, Private Rent Report, Data.SA, CC BY 4.0
+  SILO, Queensland Government, from Bureau of Meteorology records, CC BY 4.0
+  The Plotlay app repository, 2 December 2026 (module names and imports only)
+  Ville de Paris, comptage vélo, ODbL
+  © OpenStreetMap contributors (ODbL)
+  © OpenStreetMap contributors (ODbL); City of Adelaide 3D Model, Data.SA (CC BY)
+
+VISUALS (visuals/): Creative Commons Attribution 4.0 International. Keep the credit printed under each picture, and
+"Plotlay (getplotlay.com)". Map pictures also carry their base map credit: (c) OpenStreetMap contributors (ODbL),
+Protomaps; USGS The National Map, US Topo (public domain); land on world maps from Natural Earth (public domain).
+3D renders (grow by year): City of Melbourne Open Data, CC BY 4.0, ground (c) OpenStreetMap contributors (ODbL).
+
+CODE (scripts/, checks/): MIT licence (LICENSE).
+
+This is independent work using open data, not endorsed by any of the publishers.

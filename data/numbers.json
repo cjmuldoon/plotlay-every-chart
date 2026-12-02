@@ -1,0 +1,97 @@
+{
+ "noise_residential_week": 5718,
+ "noise_week": 11737,
+ "noise_peak": [
+  "Saturday",
+  23,
+  325.4
+ ],
+ "noise_districts": 71,
+ "flights_2019": 42508455,
+ "flights_2021": 1555361,
+ "flights_2025": 44848534,
+ "flights_top8_2025": [
+  "Singapore",
+  "Denpasar",
+  "Auckland",
+  "Dubai",
+  "Hong Kong",
+  "Kuala Lumpur",
+  "Doha",
+  "Tokyo"
+ ],
+ "flights_12m": 45618736,
+ "adelaide_swing": [
+  "Murray Bridge",
+  45.5,
+  "Stirling",
+  37.8
+ ],
+ "nsw_councils": 43,
+ "nsw_on_pace_12": 0,
+ "nsw_pace": [
+  "2026-09-01",
+  96862,
+  144900,
+  66.8
+ ],
+ "sa_years": [
+  "2012",
+  "2025",
+  1337
+ ],
+ "vic_evs": [
+  "2023-06-30",
+  34019,
+  "2026-09-30",
+  157224,
+  27.1
+ ],
+ "last_bus_mode": "bus",
+ "crocs": [
+  5408,
+  "1998-01-21",
+  "2026-11-27",
+  2.17,
+  5.01,
+  117
+ ],
+ "wsyd_sa1": 5072,
+ "fountain_districts": 96,
+ "ships": [
+  151,
+  20.02
+ ],
+ "rents": [
+  "2013-03",
+  339.5,
+  "2026-06",
+  630.6,
+  289.2,
+  512.7
+ ],
+ "cbd": [
+  2002,
+  2024,
+  1.31,
+  6.49
+ ],
+ "trees": [
+  465116,
+  645444
+ ],
+ "heights": {
+  "OpenStreetMap height": 51,
+  "OpenStreetMap levels": 1120,
+  "Council 3D model": 5481,
+  "Estimate": 689
+ },
+ "paris": [
+  "2019-01-01",
+  "2025-12-31",
+  "2025-09-18",
+  17841,
+  6970,
+  10810
+ ]
+}

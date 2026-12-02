@@ -1,0 +1,23 @@
+Licences of the tables in data/
+
+Each table keeps the licence of its source, as listed in README.md and NOTICE.
+
+ODC Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/): the tables derived from
+OpenStreetMap, the Ville de Paris bike counters and Eau de Paris fountains:
+  data/fountains.csv
+  data/street_bearings.csv
+  data/adelaide_heights.csv
+  data/paris_magenta.csv
+  data/paris_magenta_days.csv
+These are shared under the same licence. Credit: "(c) OpenStreetMap contributors" or "Ville de Paris" as NOTICE says.
+
+Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/): the tables from
+Australian and Victorian, NSW, South Australian and Northern Territory government sources and the City of Melbourne.
+
+Creative Commons Attribution 3.0 Australia (https://creativecommons.org/licenses/by/3.0/au/): the BITRE flight tables
+(flights_years, flights_ranks, flights_sankey).
+
+US public domain or no restrictions on use: the NYC Open Data tables (noise, street trees) and the AIS ship tables
+(USCG, BOEM, NOAA, MarineCadastre.gov).
+
+MIT (as LICENSE): plotlay_imports.csv, made from Plotlay's own module names, and visualtypes.json.

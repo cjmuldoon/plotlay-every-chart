@@ -1,0 +1,97 @@
+District,City,Streets within 5 minutes %
+Carlton,Melbourne,99.9
+North Melbourne,Melbourne,100.0
+West Melbourne (Residential),Melbourne,94.2
+East Melbourne,Melbourne,99.7
+Melbourne (CBD),Melbourne,99.5
+Docklands,Melbourne,99.7
+Melbourne (Remainder),Melbourne,86.5
+Southbank,Melbourne,89.2
+CBD & Harbour,Sydney,91.1
+Macleay Street & Woolloomooloo,Sydney,65.4
+Harris Street,Sydney,82.7
+Chinatown & CBD South,Sydney,86.4
+Oxford Street,Sydney,80.1
+Glebe Point Road,Sydney,99.6
+Crown & Baptist Streets,Sydney,91.0
+Redfern Street,Sydney,100.0
+SoHo-Little Italy-Hudson Square,New York,90.7
+Lower East Side,New York,100.0
+Tribeca-Civic Center,New York,84.8
+Chinatown-Two Bridges,New York,100.0
+Financial District-Battery Park City,New York,79.8
+Downtown Brooklyn-DUMBO-Boerum Hill,New York,100.0
+The Battery-Governors Island-Ellis Island-Liberty Island,New York,100.0
+Brooklyn Heights,New York,100.0
+Russian Hill,San Francisco,47.3
+Nob Hill,San Francisco,40.8
+Pacific Heights,San Francisco,71.2
+Financial District/South Beach,San Francisco,82.5
+Japantown,San Francisco,61.7
+Tenderloin,San Francisco,88.1
+Western Addition,San Francisco,55.1
+South of Market,San Francisco,30.1
+Hayes Valley,San Francisco,61.4
+Haight Ashbury,San Francisco,62.2
+Mission,San Francisco,27.8
+Castro/Upper Market,San Francisco,7.9
+Porte-Saint-Denis,Paris,100.0
+Porte-Saint-Martin,Paris,73.3
+Mail,Paris,100.0
+Bonne-Nouvelle,Paris,100.0
+Vivienne,Paris,100.0
+Arts-et-Métiers,Paris,97.2
+Folie-Méricourt,Paris,100.0
+Palais-Royal,Paris,36.8
+Enfants-Rouges,Paris,96.6
+Halles,Paris,98.5
+Sainte-Avoie,Paris,86.7
+Saint-Ambroise,Paris,99.0
+Saint-Germain-l'Auxerrois,Paris,87.8
+Archives,Paris,100.0
+Saint-Thomas-d'Aquin,Paris,7.6
+Saint-Merri,Paris,100.0
+Saint-Germain-des-Prés,Paris,84.9
+Saint-Gervais,Paris,100.0
+Roquette,Paris,100.0
+Monnaie,Paris,97.2
+Notre-Dame,Paris,99.2
+Arsenal,Paris,98.5
+Odéon,Paris,72.7
+Quinze-Vingts,Paris,97.2
+Sorbonne,Paris,100.0
+Saint-Victor,Paris,98.4
+Val-de-Grace,Paris,96.1
+Jardin-des-Plantes,Paris,92.0
+el Fort Pienc,Barcelona,100.0
+el Parc i la Llacuna del Poblenou,Barcelona,100.0
+la Dreta de l'Eixample,Barcelona,100.0
+la Vila Olímpica del Poblenou,Barcelona,90.2
+l'Antiga Esquerra de l'Eixample,Barcelona,100.0
+"Sant Pere, Santa Caterina i la Ribera",Barcelona,97.1
+el Barri Gòtic,Barcelona,96.4
+Sant Antoni,Barcelona,100.0
+la Barceloneta,Barcelona,97.7
+el Raval,Barcelona,98.2
+el Poble-sec,Barcelona,99.9
+la Marina del Prat Vermell,Barcelona,8.9
+Ludovisi,Rome,100.0
+Campo Marzio,Rome,100.0
+Prati,Rome,100.0
+Colonna,Rome,100.0
+Ponte,Rome,100.0
+Trevi,Rome,97.9
+Castro Pretorio,Rome,99.0
+Sant'Eustachio,Rome,100.0
+Parione,Rome,100.0
+Pigna,Rome,100.0
+Esquilino,Rome,100.0
+Monti,Rome,98.5
+Regola,Rome,100.0
+Sant'Angelo,Rome,100.0
+Campitelli,Rome,94.4
+Trastevere,Rome,98.6
+Celio,Rome,98.3
+Ripa,Rome,99.9
+Testaccio,Rome,100.0
+San Saba,Rome,90.4
